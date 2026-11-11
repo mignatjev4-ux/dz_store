@@ -1,12 +1,12 @@
 {{ config(distributed_by='order_id') }}
--- Задание 4. Факт заказов: одна строка — один заказ. Тестовые заказы в витрину не попадают.
--- Материализация — table (задана для папки marts в dbt_project.yml).
+
 select
     order_id,
     customer_id,
     order_date,
     ordered_at,
     order_status,
+    items_count,
     order_amount,
     paid_amount,
     refunded_amount,
